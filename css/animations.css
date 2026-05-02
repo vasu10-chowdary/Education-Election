@@ -1,0 +1,199 @@
+/* animations.css — ElectBot micro-animations & transitions */
+
+/* ─── Typing Indicator ─────────────────────────────────────────────────── */
+.typing-indicator {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 12px 16px;
+}
+.typing-indicator span {
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  animation: typingBounce 1.2s infinite ease-in-out;
+}
+.typing-indicator span:nth-child(2) { animation-delay: 0.2s; }
+.typing-indicator span:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes typingBounce {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.5; }
+  30% { transform: translateY(-8px); opacity: 1; }
+}
+
+/* ─── Chat Message Animations ──────────────────────────────────────────── */
+.chat-message {
+  animation: messageSlideIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.chat-message.user {
+  animation: messageSlideInRight 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes messageSlideIn {
+  from { opacity: 0; transform: translateX(-20px) scale(0.95); }
+  to   { opacity: 1; transform: translateX(0) scale(1); }
+}
+@keyframes messageSlideInRight {
+  from { opacity: 0; transform: translateX(20px) scale(0.95); }
+  to   { opacity: 1; transform: translateX(0) scale(1); }
+}
+
+/* ─── View Transitions ──────────────────────────────────────────────────── */
+.view-panel {
+  animation: viewFadeIn 0.3s ease both;
+}
+@keyframes viewFadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── Nav Item Hover ─────────────────────────────────────────────────────── */
+.nav-item {
+  transition: background 0.2s ease, transform 0.15s ease, color 0.2s ease;
+}
+.nav-item:hover { transform: translateX(4px); }
+.nav-item.active { transform: translateX(6px); }
+
+/* ─── Card Hover Lift ─────────────────────────────────────────────────── */
+.card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+}
+
+/* ─── Button Press ──────────────────────────────────────────────────────── */
+.btn {
+  transition: transform 0.1s ease, box-shadow 0.15s ease, background 0.2s ease, opacity 0.2s ease;
+}
+.btn:active { transform: scale(0.96); }
+.btn:hover { box-shadow: 0 4px 16px rgba(249,168,37,0.3); }
+
+/* ─── Quiz Option Feedback ──────────────────────────────────────────────── */
+.quiz-option {
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+.quiz-option:hover:not(.disabled) { transform: translateX(4px); }
+.quiz-option.correct {
+  animation: correctPulse 0.5s ease;
+  background: rgba(76,175,80,0.2) !important;
+  border-color: #4caf50 !important;
+}
+.quiz-option.wrong {
+  animation: wrongShake 0.4s ease;
+  background: rgba(244,67,54,0.2) !important;
+  border-color: #f44336 !important;
+}
+
+@keyframes correctPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+@keyframes wrongShake {
+  0%,100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+/* ─── Score Badge Entrance ──────────────────────────────────────────────── */
+.score-badge {
+  animation: badgePop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+@keyframes badgePop {
+  from { opacity: 0; transform: scale(0.3) rotate(-10deg); }
+  to   { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+/* ─── Checklist Item ─────────────────────────────────────────────────── */
+.checklist-item {
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+.checklist-item:hover { transform: translateX(3px); }
+.checklist-item.checked { text-decoration: line-through; opacity: 0.7; }
+
+/* ─── Sidebar Toggle ─────────────────────────────────────────────────── */
+.sidebar {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), width 0.3s ease;
+}
+
+/* ─── DYK Fact Slide ─────────────────────────────────────────────────── */
+.dyk-fact {
+  animation: dykSlide 0.4s ease both;
+}
+@keyframes dykSlide {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── Spinner ────────────────────────────────────────────────────────── */
+.spinner {
+  width: 22px; height: 22px;
+  border: 3px solid rgba(255,255,255,0.15);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  display: inline-block;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ─── Progress Bar Fill ──────────────────────────────────────────────── */
+.progress-fill {
+  transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ─── Toast Notification ─────────────────────────────────────────────── */
+.toast {
+  animation: toastIn 0.35s ease, toastOut 0.35s ease 2.65s forwards;
+}
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(20px) scale(0.95); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes toastOut {
+  from { opacity: 1; transform: translateY(0); }
+  to   { opacity: 0; transform: translateY(-10px); }
+}
+
+/* ─── Level Badge Glow ───────────────────────────────────────────────── */
+.level-badge {
+  animation: levelGlow 3s ease-in-out infinite alternate;
+}
+@keyframes levelGlow {
+  from { box-shadow: 0 0 6px rgba(249,168,37,0.3); }
+  to   { box-shadow: 0 0 18px rgba(249,168,37,0.7); }
+}
+
+/* ─── Home Hero Entrance ─────────────────────────────────────────────── */
+.hero-title {
+  animation: heroSlide 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) 0.1s both;
+}
+.hero-subtitle {
+  animation: heroSlide 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) 0.25s both;
+}
+.hero-cta {
+  animation: heroSlide 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) 0.4s both;
+}
+@keyframes heroSlide {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── Ripple on Button Click ─────────────────────────────────────────── */
+.btn-ripple {
+  position: relative;
+  overflow: hidden;
+}
+.btn-ripple::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, rgba(255,255,255,0.25) 0%, transparent 70%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.btn-ripple:active::after { opacity: 1; }

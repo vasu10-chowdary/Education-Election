@@ -1,0 +1,218 @@
+{
+  "beginner": [
+    {
+      "id": "b1",
+      "question": "What is the minimum age required to vote in India?",
+      "options": ["16 years", "18 years", "21 years", "25 years"],
+      "correct": 1,
+      "explanation": "As per Article 326 of the Indian Constitution, every citizen who is 18 years of age or older has the right to vote in elections."
+    },
+    {
+      "id": "b2",
+      "question": "Which body is responsible for conducting elections in India?",
+      "options": ["Supreme Court", "Parliament", "Election Commission of India", "NITI Aayog"],
+      "correct": 2,
+      "explanation": "The Election Commission of India (ECI) is an autonomous constitutional body responsible for administering election processes in India, established under Article 324."
+    },
+    {
+      "id": "b3",
+      "question": "What does EVM stand for?",
+      "options": ["Electronic Voting Machine", "Election Verification Module", "Electoral Vote Monitor", "Electronic Voter Management"],
+      "correct": 0,
+      "explanation": "EVM stands for Electronic Voting Machine. It is used to record votes electronically, replacing traditional paper ballot boxes to make voting faster and more accurate."
+    },
+    {
+      "id": "b4",
+      "question": "What does NOTA stand for?",
+      "options": ["No Other Than Allowed", "None Of The Above", "Not On The Agenda", "National Option To Abstain"],
+      "correct": 1,
+      "explanation": "NOTA (None Of The Above) is an option on the EVM ballot that allows voters to reject all candidates without voting for any of them. It was introduced in 2013 after a Supreme Court ruling."
+    },
+    {
+      "id": "b5",
+      "question": "What is the primary identity document for voting in India?",
+      "options": ["Aadhaar Card", "Passport", "EPIC (Voter ID Card)", "PAN Card"],
+      "correct": 2,
+      "explanation": "The EPIC (Electors Photo Identity Card), commonly called the Voter ID Card, is the primary document for voting. However, several alternative documents like Aadhaar, Passport, or Driving License are also accepted."
+    },
+    {
+      "id": "b6",
+      "question": "For how many years is the Lok Sabha elected?",
+      "options": ["2 years", "3 years", "4 years", "5 years"],
+      "correct": 3,
+      "explanation": "The Lok Sabha (House of the People) is elected for a term of 5 years under Article 83 of the Constitution, unless dissolved earlier by the President."
+    },
+    {
+      "id": "b7",
+      "question": "Which form is used to register as a new voter in India?",
+      "options": ["Form 1", "Form 6", "Form 8", "Form 10"],
+      "correct": 1,
+      "explanation": "Form 6 is used by eligible citizens to apply for inclusion of their name in the Electoral Roll for the first time. It can be submitted online via the NVSP portal or offline."
+    },
+    {
+      "id": "b8",
+      "question": "What is a Polling Booth?",
+      "options": ["A phone booth for election calls", "A designated place where voters cast their votes", "An office of the Election Commission", "A booth where candidates register"],
+      "correct": 1,
+      "explanation": "A Polling Booth (or Polling Station) is a designated place where voters go to cast their votes on election day. Each booth serves voters from a specific geographic area."
+    },
+    {
+      "id": "b9",
+      "question": "Can you vote without a Voter ID card on election day?",
+      "options": ["No, Voter ID is mandatory", "Yes, with alternative photo ID documents", "Only if you have Aadhaar", "No, you must have all documents"],
+      "correct": 1,
+      "explanation": "Yes! The Election Commission allows voters to use 12 alternative photo identity documents such as Aadhaar, Passport, Driving License, PAN Card, MNREGA Job Card, etc., if they don't have their Voter ID."
+    },
+    {
+      "id": "b10",
+      "question": "What is the NVSP portal used for?",
+      "options": ["Watching election results live", "Registering to vote and checking voter roll", "Filing election complaints", "Tracking candidate information"],
+      "correct": 1,
+      "explanation": "The National Voters' Service Portal (NVSP) at voters.eci.gov.in allows citizens to register to vote, check their name in the electoral roll, find their polling station, and update voter details online."
+    }
+  ],
+  "intermediate": [
+    {
+      "id": "i1",
+      "question": "What is VVPAT?",
+      "options": ["Voter Verified Paper Audit Trail", "Virtual Voting Paper And Tracking", "Verified Vote Paper Audit Tally", "Voter Verified Poll Audit Technology"],
+      "correct": 0,
+      "explanation": "VVPAT (Voter Verifiable Paper Audit Trail) is a device attached to EVMs. After casting a vote, it prints a paper slip showing the candidate and symbol voted for, visible to the voter for 7 seconds, providing transparency and verifiability."
+    },
+    {
+      "id": "i2",
+      "question": "What is the role of the Returning Officer (RO)?",
+      "options": ["To transport EVMs", "To oversee the entire election process in a constituency", "To count postal ballots only", "To register new voters"],
+      "correct": 1,
+      "explanation": "The Returning Officer is a senior government official appointed by the Election Commission who is responsible for conducting elections in a specific constituency — from accepting nominations to declaring results."
+    },
+    {
+      "id": "i3",
+      "question": "What is the Model Code of Conduct (MCC)?",
+      "options": ["A code for election officials", "Guidelines for political parties and candidates during elections", "A code for voters at polling booths", "Rules for media during elections"],
+      "correct": 1,
+      "explanation": "The Model Code of Conduct is a set of guidelines issued by the Election Commission that political parties and candidates must follow during the election period. It comes into effect from the date of election announcement."
+    },
+    {
+      "id": "i4",
+      "question": "What is a constituency?",
+      "options": ["A group of election officials", "A geographic area that elects one representative to the legislature", "The headquarters of ECI", "A political party's district office"],
+      "correct": 1,
+      "explanation": "A constituency (also called a seat or electoral district) is a defined geographic area whose residents are entitled to elect a representative to the legislature. India has 543 Lok Sabha constituencies."
+    },
+    {
+      "id": "i5",
+      "question": "What does a Booth Level Officer (BLO) do?",
+      "options": ["Manages law and order at booths", "Updates and maintains the electoral roll at booth level", "Operates the EVM machine", "Counts votes at the booth"],
+      "correct": 1,
+      "explanation": "A Booth Level Officer (BLO) is a government employee assigned to each polling booth to maintain the electoral roll — adding new voters, removing deceased voters, and updating addresses in their area."
+    },
+    {
+      "id": "i6",
+      "question": "Which of these is NOT a difference between Lok Sabha and Rajya Sabha elections?",
+      "options": ["Lok Sabha members are directly elected by voters", "Rajya Sabha is elected by state legislative assemblies", "Rajya Sabha has a 5-year fixed term like Lok Sabha", "Rajya Sabha is a permanent body that is never dissolved"],
+      "correct": 2,
+      "explanation": "The Rajya Sabha is a permanent body — it is NOT dissolved. Members serve 6-year staggered terms, with one-third retiring every 2 years. The Lok Sabha has a 5-year fixed term and can be dissolved."
+    },
+    {
+      "id": "i7",
+      "question": "What is a postal ballot?",
+      "options": ["Voting by sending a letter to ECI", "A vote cast by certain categories of voters remotely without attending the polling booth", "Online voting system", "A duplicate ballot paper"],
+      "correct": 1,
+      "explanation": "Postal ballots allow certain eligible voters — including election duty officials, armed forces personnel, senior citizens (85+), persons with disabilities, and COVID-19 patients — to vote remotely without visiting the polling booth."
+    },
+    {
+      "id": "i8",
+      "question": "What is Form 7 used for in the electoral process?",
+      "options": ["New voter registration", "Applying for objection to inclusion of a name in electoral roll", "Changing voter details", "Requesting a new Voter ID"],
+      "correct": 1,
+      "explanation": "Form 7 is filed when any person objects to or challenges the inclusion of a particular name in the Electoral Roll — for instance, if a deceased person's name hasn't been removed."
+    },
+    {
+      "id": "i9",
+      "question": "What is Section 49-O?",
+      "options": ["The section allowing NOTA voting", "The provision that allows a voter to formally abstain at the polling station", "The section on EVM security", "The provision on election results declaration"],
+      "correct": 1,
+      "explanation": "Rule 49-O of the Conduct of Elections Rules, 1961 allows a voter to formally record their decision NOT to vote for any candidate at the polling station. However, NOTA on EVMs (2013) is now the more common way to reject all candidates."
+    },
+    {
+      "id": "i10",
+      "question": "How many phases can an Indian General Election have?",
+      "options": ["Fixed at 2 phases", "Fixed at 5 phases", "Variable, can range from 1 to 7+ phases", "Fixed at 3 phases"],
+      "correct": 2,
+      "explanation": "Indian General Elections are conducted in multiple phases to manage security and logistics. The number of phases varies — the 2024 General Election was held in 7 phases, while some state elections are held in a single phase."
+    }
+  ],
+  "advanced": [
+    {
+      "id": "a1",
+      "question": "Under which article of the Indian Constitution is the Election Commission of India established?",
+      "options": ["Article 315", "Article 324", "Article 280", "Article 356"],
+      "correct": 1,
+      "explanation": "Article 324 of the Indian Constitution vests the superintendence, direction, and control of elections in the Election Commission of India. It guarantees ECI's independence from the executive."
+    },
+    {
+      "id": "a2",
+      "question": "What is Section 126 of the Representation of the People Act, 1951?",
+      "options": ["The section on voter registration", "The prohibition on campaigning 48 hours before polling ends", "The section defining a 'valid vote'", "The section on EVM tampering penalties"],
+      "correct": 1,
+      "explanation": "Section 126 of the RP Act, 1951 prohibits election campaigning — including public meetings, processions, and broadcasts — within 48 hours before the close of polling. Violating this is an electoral offence."
+    },
+    {
+      "id": "a3",
+      "question": "What is a 'countermanding of election'?",
+      "options": ["Re-counting of votes", "Cancellation of an election due to death of a candidate", "Postponement due to bad weather", "Cancellation due to EVM malfunction"],
+      "correct": 1,
+      "explanation": "Countermanding of election means cancellation of an election. Under Section 52 of the RP Act, if a recognized party's candidate dies between the last date for withdrawal and polling day, the election in that constituency is countermanded and rescheduled."
+    },
+    {
+      "id": "a4",
+      "question": "What is the constitutional provision for election disputes (election petitions)?",
+      "options": ["Article 324", "Article 329", "Article 226", "Article 32"],
+      "correct": 1,
+      "explanation": "Article 329(b) of the Constitution states that no election to Parliament or State Legislature shall be called in question except by an election petition presented to such authority as may be prescribed by appropriate legislation (the High Court)."
+    },
+    {
+      "id": "a5",
+      "question": "What is the 'strong room' protocol in Indian elections?",
+      "options": ["Security protocol for the Chief Election Commissioner", "Secure storage facility for EVMs after polling and before counting", "Protocol for securing candidate nomination papers", "Security for VIP voters"],
+      "correct": 1,
+      "explanation": "After polling ends, EVMs are sealed and stored in a 'strong room' — a secure storage facility under 24/7 CCTV surveillance, guarded by central forces, with candidate representatives allowed to watch from outside until counting day."
+    },
+    {
+      "id": "a6",
+      "question": "Under what grounds can a person be disqualified from being registered as a voter?",
+      "options": ["Non-payment of taxes", "Not having Aadhaar card", "Being of unsound mind or convicted of corrupt practices", "Being a government employee"],
+      "correct": 2,
+      "explanation": "Under Article 326 and the RP Act, 1950, a person is disqualified from voter registration if they are: (1) not a citizen of India, (2) under 18 years of age, (3) declared of unsound mind by a competent court, or (4) disqualified under any law relating to corrupt practices or crimes."
+    },
+    {
+      "id": "a7",
+      "question": "What is the 'Two-Member Constituency' issue in Indian electoral history?",
+      "options": ["A provision for SC/ST reserved constituencies", "A historical system where one constituency returned two MPs", "A system for Union Territories", "A provision for proportional representation"],
+      "correct": 1,
+      "explanation": "Before the Representation of the People (Amendment) Act, 1956, India had two-member constituencies where one seat was reserved for SC/ST candidates. This was abolished to ensure single-member constituencies for clearer representation."
+    },
+    {
+      "id": "a8",
+      "question": "What is the significance of the 'Mandal Commission' in Indian electoral politics?",
+      "options": ["It recommended EVM introduction", "It recommended OBC reservation in government jobs, affecting electoral mobilization", "It recommended delimitation of constituencies", "It recommended lowering the voting age to 18"],
+      "correct": 1,
+      "explanation": "The Mandal Commission (1980) recommended 27% reservation for OBCs in government jobs. Its implementation in 1990 significantly transformed Indian electoral politics by mobilizing OBC communities as a major political force."
+    },
+    {
+      "id": "a9",
+      "question": "What is the Anti-Defection Law in India?",
+      "options": ["A law against voting fraud", "The Tenth Schedule that disqualifies legislators who defect from their party", "A law against electoral malpractice", "A law preventing candidates from switching constituencies"],
+      "correct": 1,
+      "explanation": "The Tenth Schedule to the Constitution (added by the 52nd Amendment, 1985) provides for disqualification of members of Parliament or State Legislatures on grounds of defection from one political party to another."
+    },
+    {
+      "id": "a10",
+      "question": "What was the landmark Supreme Court judgment that introduced NOTA?",
+      "options": ["Kesavananda Bharati v. State of Kerala", "People's Union for Civil Liberties v. Union of India (2013)", "S.R. Bommai v. Union of India", "Indira Gandhi v. Raj Narain"],
+      "correct": 1,
+      "explanation": "In People's Union for Civil Liberties (PUCL) v. Union of India (2013), the Supreme Court directed the Election Commission to provide NOTA (None Of The Above) as an option on EVMs, upholding the right of voters to reject all candidates."
+    }
+  ]
+}

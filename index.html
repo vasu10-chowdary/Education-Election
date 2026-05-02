@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ElectBot - Indian Election AI Assistant</title>
+  <meta name="description" content="An interactive AI-powered assistant to help you understand the Indian election process.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/animations.css">
+</head>
+<body>
+  <div class="app-container">
+    
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+      <div class="logo">
+        <span class="logo-icon">🇮🇳</span>
+        <span class="logo-text">ElectBot</span>
+      </div>
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+    </header>
+
+    <!-- Sidebar Overlay (Mobile) -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <span class="logo-icon">🇮🇳</span>
+          <span class="logo-text">ElectBot</span>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" title="Toggle Dark/Light Mode">☀️</button>
+      </div>
+
+      <div class="sidebar-nav">
+        <div class="nav-item active" data-view="home">
+          <span class="nav-icon">🏠</span> Home
+        </div>
+        <div class="nav-item" data-view="chat">
+          <span class="nav-icon">🤖</span> AI Assistant
+        </div>
+        <div class="nav-item" data-view="quiz">
+          <span class="nav-icon">🧠</span> Knowledge Quiz
+        </div>
+        <div class="nav-item" data-view="map">
+          <span class="nav-icon">🗺️</span> Polling Stations
+        </div>
+        <div class="nav-item" data-view="resources">
+          <span class="nav-icon">📖</span> Resources & FAQs
+        </div>
+      </div>
+
+      <!-- Did You Know Widget -->
+      <div class="sidebar-widgets">
+        <div class="dyk-widget">
+          <div class="dyk-title">💡 Did You Know?</div>
+          <div class="dyk-text dyk-fact" id="dyk-text">Loading fact...</div>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="level-indicator">
+          Level: <span class="level-badge" id="sidebar-level">🌱 Beginner</span>
+        </div>
+        <button class="btn-icon" id="set-api-key-btn" title="Settings / API Key">⚙️</button>
+      </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      
+      <!-- VIEW: HOME -->
+      <section class="view-panel active" id="view-home">
+        <div class="home-hero">
+          <h1 class="hero-title">Demystifying Indian Elections</h1>
+          <p class="hero-subtitle">Your personal AI guide to understanding the world's largest democratic process. Learn, test your knowledge, and get ready to vote.</p>
+          <button class="btn btn-accent btn-ripple hero-cta" data-action="chat" style="font-size: 1.1rem; padding: 14px 32px;">
+            Start Chatting 🤖
+          </button>
+        </div>
+
+        <div class="quick-actions">
+          <div class="action-card card" data-action="quiz">
+            <div class="action-icon">🧠</div>
+            <h3 class="action-title">Take a Quiz</h3>
+            <p class="action-desc">Test your election knowledge across 3 difficulty levels.</p>
+          </div>
+          <div class="action-card card" data-action="map">
+            <div class="action-icon">🗺️</div>
+            <h3 class="action-title">Find Polling Booth</h3>
+            <p class="action-desc">Locate sample polling stations in major cities.</p>
+          </div>
+          <div class="action-card card" data-action="checklist">
+            <div class="action-icon">✅</div>
+            <h3 class="action-title">Voter Checklist</h3>
+            <p class="action-desc">Check your eligibility and prepare for election day.</p>
+          </div>
+        </div>
+
+        <!-- Education Module -->
+        <div class="education-module">
+          <h2 class="section-title text-center" style="margin-top: 40px;">Step-by-Step Election Guide</h2>
+          <p class="section-subtitle text-center">Everything you need to know about voting</p>
+          
+          <div class="edu-steps">
+            <div class="edu-step card">
+              <div class="edu-step-header">
+                <div class="edu-step-num">1</div>
+                <h3 class="edu-step-title">Voter Registration</h3>
+                <span class="edu-step-icon">+</span>
+              </div>
+              <div class="edu-step-content">
+                <p>Registering to vote is the first step! Fill out <strong>Form 6</strong> on <a href="https://voters.eci.gov.in" target="_blank">voters.eci.gov.in</a>.</p>
+                <p><strong>🌾 Village Tip:</strong> Your local Booth Level Officer (BLO) can visit your home to help you register. Ask your Gram Panchayat!</p>
+              </div>
+            </div>
+            
+            <div class="edu-step card">
+              <div class="edu-step-header">
+                <div class="edu-step-num">2</div>
+                <h3 class="edu-step-title">Eligibility & Documents</h3>
+                <span class="edu-step-icon">+</span>
+              </div>
+              <div class="edu-step-content">
+                <p>You must be an Indian citizen and 18+ years old. You need a Voter ID or one of 12 alternative IDs (Aadhaar, PAN, Bank Passbook, etc.).</p>
+              </div>
+            </div>
+
+            <div class="edu-step card">
+              <div class="edu-step-header">
+                <div class="edu-step-num">3</div>
+                <h3 class="edu-step-title">How to Vote (EVM & VVPAT)</h3>
+                <span class="edu-step-icon">+</span>
+              </div>
+              <div class="edu-step-content">
+                <p>Inside the booth, press the button next to your candidate's symbol on the EVM. A paper slip (VVPAT) will show your vote for 7 seconds to confirm it.</p>
+              </div>
+            </div>
+
+            <div class="edu-step card">
+              <div class="edu-step-header">
+                <div class="edu-step-num">4</div>
+                <h3 class="edu-step-title">Polling Day Process</h3>
+                <span class="edu-step-icon">+</span>
+              </div>
+              <div class="edu-step-content">
+                <p>Find your booth, show your ID, get your finger inked, and cast your vote. Your vote is completely secret!</p>
+                <p><strong>🌾 Village Tip:</strong> Special transport is often arranged in rural areas. Check with your local administration.</p>
+              </div>
+            </div>
+
+            <div class="edu-step card">
+              <div class="edu-step-header">
+                <div class="edu-step-num">5</div>
+                <h3 class="edu-step-title">Counting & Results</h3>
+                <span class="edu-step-icon">+</span>
+              </div>
+              <div class="edu-step-content">
+                <p>Votes are counted under strict security. The candidate with the most votes wins (First Past The Post system).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW: CHAT -->
+      <section class="view-panel" id="view-chat">
+        <div class="chat-container">
+          <div class="chat-history" id="chat-history">
+            <!-- Messages injected via JS -->
+          </div>
+          <div class="chat-input-area">
+            <div class="chat-input-wrap">
+              <button class="btn-icon" id="chat-clear" title="Clear Chat">🧹</button>
+              <input type="text" id="chat-input" placeholder="Ask about EVMs, registration, NOTA..." autocomplete="off">
+              <button class="btn-icon" id="chat-send" title="Send Message">📤</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW: QUIZ -->
+      <section class="view-panel" id="view-quiz">
+        <div id="quiz-content">
+          <!-- Quiz injected via JS -->
+        </div>
+      </section>
+
+      <!-- VIEW: MAP -->
+      <section class="view-panel" id="view-map">
+        <div id="map-content">
+          <!-- Map injected via JS -->
+        </div>
+      </section>
+
+      <!-- VIEW: RESOURCES -->
+      <section class="view-panel" id="view-resources">
+        <div id="checklist-content">
+          <!-- Checklist injected via JS -->
+        </div>
+        
+        <div class="resources-view" style="margin-top: 60px;">
+          <h2 class="section-title text-center">Frequently Asked Questions</h2>
+          <p class="section-subtitle text-center">Common doubts about the election process</p>
+          <div id="faq-list">
+            <!-- FAQs injected via JS -->
+          </div>
+        </div>
+      </section>
+      
+    </main>
+  </div>
+
+  <!-- API Key Modal -->
+  <div class="modal-overlay hidden" id="api-key-modal">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close">×</button>
+      <h2 class="modal-title">⚙️ Settings</h2>
+      <p class="modal-desc">
+        ElectBot uses a built-in offline knowledge base by default. 
+        To enable true AI conversational capabilities, you can provide a free <strong>Google Gemini API Key</strong>.
+      </p>
+      <div class="input-group">
+        <label for="api-key-input" style="display:block; margin-bottom:8px; font-weight:600;">Gemini API Key (Optional)</label>
+        <input type="password" id="api-key-input" class="modal-input" placeholder="AIzaSy...">
+        <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 8px;">
+          Your key is stored <strong>only locally</strong> in your browser's localStorage. Get one at <a href="https://aistudio.google.com/" target="_blank">aistudio.google.com</a>.
+        </p>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-outline" id="clear-api-key">Clear Key</button>
+        <button class="btn btn-accent" id="save-api-key">Save Key</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Scripts -->
+  <script src="./js/utils.js"></script>
+  <script src="./js/data-dyk.js"></script>
+  <script src="./js/data-faqs.js"></script>
+  <script src="./js/data-questions.js"></script>
+  <script src="./js/data-locations.js"></script>
+  <script src="./js/knowledge.js"></script>
+  <script src="./js/chat.js"></script>
+  <script src="./js/quiz.js"></script>
+  <script src="./js/map.js"></script>
+  <script src="./js/checklist.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
